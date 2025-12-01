@@ -1,4 +1,4 @@
-> **[INSERT GIF HERE: A sweeping shot of the scene, transitioning from "Unlit/Raw" view to the fully rendered "Post-Soviet" aesthetic to demonstrate the pipeline's impact]**
+![Raw_Lit_Yard-ezgif com-optimize](https://github.com/user-attachments/assets/89ba7f21-5e19-4c13-83ea-525296d5f9c0)
 
 ## 1. Introduction: The Digital Lens
 In photography, the final image is rarely just what the sensor captures; it is the result of lenses, filters, and exposure settings working in unison. For *Slice of Post-Soviet Yard*, I approached Unity's **Universal Render Pipeline (URP)** with the same mindset. 
@@ -25,7 +25,9 @@ I pivoted to a pragmatic, robust solution using an **Orthographic Camera** and *
 3.  **The Binding:** The camera outputs to a **Render Texture**, which provides a real-time, top-down color map of the ground.
 4.  **The Shader:** The grass shader converts its World Position to UV space and samples this texture to blend its base color with the ground.
 
-> **[INSERT IMAGE/GIF HERE: A split view. Left side: The Top-Down Orthographic Camera view (The Render Texture). Right side: The Grass Shader blending seamlessly with the terrain using that texture]**
+<img alt="image_2025-12-01_23-17-21" src="https://github.com/user-attachments/assets/a67cde6e-3949-4510-b34f-9da4af56afe0" />
+
+*Left side: The Top-Down Orthographic Camera view (The Render Texture). Right side: The Grass Shader blending seamlessly with the terrain using that texture*
 
 ---
 
@@ -40,7 +42,7 @@ The Retro effect acts as a global filter, implemented via a custom Render Featur
 * **Process:** Downsampling UVs -> Bayer Matrix Dithering -> Color Quantization -> Palette Swapping.
 * **Output:** A stylistic reinterpretation of the frame.
 
-> **[INSERT GIF HERE: A toggle comparison. Toggle ON: The scene with Pixelation/Dithering/Quantization. Toggle OFF: The high-res modern render. Show this happening in real-time]**
+![Movie_Slice-of-Post-Soviet-Yard_Effect_Video_001-ezgif com-optimize](https://github.com/user-attachments/assets/e47f67aa-c16f-4d41-982d-dbc5067a66b7)
 
 ---
 
@@ -49,9 +51,9 @@ The Retro effect acts as a global filter, implemented via a custom Render Featur
 One of the most significant engineering hurdles was the interaction between the **Global Fog** and **Transparent Objects** (specifically the water).
 
 ### The Conflict
-* [cite_start]**Unity Built-in Fog:** Did not affect the Skybox, creating a jarring disconnect between the foggy geometry and the clear sky[cite: 460].
+* **Unity Built-in Fog:** Did not affect the Skybox, creating a jarring disconnect between the foggy geometry and the clear sky.
 * **Custom Renderer Feature (Default):** When I implemented custom fog as a Fullscreen feature, the default injection point in URP is `Before Rendering Transparents`.
-* **The Result:** The fog was applied to the opaque geometry (buildings, terrain), but the transparent water was rendered *after* the fog pass. [cite_start]This made the water look mistakenly clear and "on top" of the fog[cite: 496].
+* **The Result:** The fog was applied to the opaque geometry (buildings, terrain), but the transparent water was rendered *after* the fog pass. This made the water look mistakenly clear and "on top" of the fog.
 
 ### The Fix: Pipeline Re-ordering
 The solution was found in the URP Renderer Data asset. By changing the **Injection Point** of the Fog Renderer Feature:
@@ -61,7 +63,9 @@ The solution was found in the URP Renderer Data asset. By changing the **Injecti
 
 This forces the pipeline to render the Opaque Geometry -> Skybox -> Transparent Water -> **THEN apply the Fog Pass**. This ensures the water and skybox are correctly obscured by the atmosphere, unifying the scene.
 
-> **[INSERT GIF HERE: "The Injection Point Fix." Frame 1: Incorrect rendering (Water looks clear/weird, sitting on top of fog). Frame 2: Correct rendering (Water is properly integrated into the foggy atmosphere)]**
+![Fog_Bug](https://github.com/user-attachments/assets/a846fa95-29b5-4e3c-ab56-f745d6007730)
+
+*Before: Incorrect rendering (Water looks clear/weird, sitting on top of fog). After: Correct rendering (Water is properly integrated into the foggy atmosphere)*
 
 ---
 *Next Page: Diving into the vertex math and shader logic of the geometry.*
