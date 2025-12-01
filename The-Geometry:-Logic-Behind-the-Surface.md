@@ -76,3 +76,9 @@ void MainLight_float(float3 WorldPos, out float3 Direction, out float3 Color, ou
         ShadowAtten = mainLight.shadowAttenuation;
     #endif
 }
+```
+
+
+---
+
+*Next Page: Finalizing the mood with Atmosphere, Lighting, and Optimization.*
