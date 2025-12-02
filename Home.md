@@ -27,4 +27,4 @@ The documentation is structured into three logical layers, moving from individua
 * **Optimization:** Strategies for managing GPU instancing and Render Texture economy.
 
 ---
-[⬅️ Return to Main Repository](../README.md)
+[⬅️ Return to Main Repository](https://github.com/HangyBoi/Slice-of-Post-Soviet-Yard)
