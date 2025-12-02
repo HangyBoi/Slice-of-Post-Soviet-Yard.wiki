@@ -12,6 +12,7 @@ Standard Unity fog is functional but limited—it applies a uniform blanket base
 
 ![image14](https://github.com/user-attachments/assets/7b3a8ca4-9878-4e55-a3b1-f6f6cdfa805d)
 
+*For with added Distance, Height and Horizon Fade settings, Color Gradient. Fog settings were controlled during presentation.*
 
 ### The Three-Axis Control
 Unlike standard linear fog, this shader calculates density based on three distinct factors combined via `Lerp` and `Multiply` nodes:
@@ -23,7 +24,9 @@ Unlike standard linear fog, this shader calculates density based on three distin
 ### The Color Gradient
 Instead of a single flat color, the shader samples a **Color Gradient**. This allows the fog to shift hues based on distance or height—for example, appearing bluish-grey nearby but shifting to a warmer pollution-haze near the horizon.
 
-> **[INSERT DIAGRAM HERE: A visual breakdown of the Fog Shader Graph, highlighting the "Height Fade" and "Horizon Fade" node groups.]**
+<img alt="image56" src="https://github.com/user-attachments/assets/f497478e-e131-45c4-9a2d-b9ffd3700d09" />
+
+*A visual breakdown of the Fog Shader Graph, highlighting the "Height Fade" and "Horizon Fade" node groups.*
 
 ---
 
@@ -32,7 +35,7 @@ Lighting was treated as a narrative element. I created two distinct lighting sce
 
 * **Global Illumination:** A primary Directional Light acts as the sun/moon.
 * **Artificial "Pockets":** For the night scene, I relied on **Spot** and **Point Lights** to create high-contrast pockets of interest—car headlights illuminating the fog, and warm streetlamps casting glows on the asphalt.
-* [**Ambient Occlusion:** A screen-space Ambient Occlusion (SSAO) pass was added to ground the objects, darkening corners and crevices that the sunlight couldn't reach, which is essential for the "gritty" post-soviet aesthetic.
+* **Ambient Occlusion:** A screen-space Ambient Occlusion (SSAO) pass was added to ground the objects, darkening corners and crevices that the sunlight couldn't reach, which is essential for the "gritty" post-soviet aesthetic.
 
 ---
 
@@ -44,7 +47,9 @@ This optional stage of the Retro Render Feature acts as an extreme form of Color
 * **Lookup:** This grayscale value is used as a UV coordinate to sample a **Lookup Table (LUT)** texture.
 * **Result:** This allows for instantaneous, dramatic stylistic shifts—from a realistic color scheme to a 4-color "GameBoy" style or a high-contrast "Thermal" look — without changing any assets in the scene.
 
-> **[INSERT IMAGE HERE: A showcase of the same camera angle rendered with 3 different Palette LUTs: Standard, "Matrix Green," and "Thermal Red."]**
+![Movie_Slice-of-Post-Soviet-Yard_Palette_Video_001-ezgif com-optimize](https://github.com/user-attachments/assets/536c1f19-2912-4c6e-b6c0-89cea2a5e8c0)
+
+*Same angle, but different moods through color palettes changes in real-time.*
 
 ---
 
