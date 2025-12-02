@@ -132,4 +132,4 @@ To achieve specific stylized shading and ensure the grass reacted correctly to s
 ```
 
 ---
-*Next Page: [The Digital Lens](./B_The_Digital_Lens.md)*
+*Next Page: [The Digital Lens](https://github.com/HangyBoi/Slice-of-Post-Soviet-Yard/wiki/B.-The-Digital-Lens:-Pipeline-&-Post%E2%80%90Processing)*
