@@ -3,7 +3,7 @@
 *Geometry that reacts to the world.*
 
 ## 1. Introduction
-The foundation of *Slice of Post-Soviet Yard* lies in its surfaces. Rather than using static meshes, I engineered "reactive geometry"—objects that understand their position in the world, the depth of the water, or the color of the ground beneath them. This page details the shader architecture for the Grass and Water.
+The foundation of *Slice of Post-Soviet Yard* lies in its surfaces. Rather than using static meshes, I engineered "reactive geometry" - objects that understand their position in the world, the depth of the water, or the color of the ground beneath them. This page details the shader architecture for the Grass and Water.
 
 ---
 
