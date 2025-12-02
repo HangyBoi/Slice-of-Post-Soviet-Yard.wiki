@@ -10,6 +10,9 @@ With the pipeline established and the geometry reactive, the final layer of the 
 ## 2. Advanced Atmospheric Fog
 Standard Unity fog is functional but limited—it applies a uniform blanket based on distance and, crucially, often fails to blend correctly with the Skybox. To achieve a true sense of depth and "thick" atmosphere, I engineered a custom **Fullscreen Fog Shader**.
 
+![image14](https://github.com/user-attachments/assets/7b3a8ca4-9878-4e55-a3b1-f6f6cdfa805d)
+
+
 ### The Three-Axis Control
 Unlike standard linear fog, this shader calculates density based on three distinct factors combined via `Lerp` and `Multiply` nodes:
 
