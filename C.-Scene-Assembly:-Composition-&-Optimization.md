@@ -33,4 +33,4 @@ Rendering dense grass and fullscreen effects requires mindful engineering.
 * **Feature Toggling:** The Retro Shader graph utilizes `Branch` nodes to completely bypass expensive logic (like Palette Swapping) when the feature is disabled, saving GPU cycles.
 
 ---
-*Return to [README](../README.md)*
+*Return to [README](https://github.com/HangyBoi/Slice-of-Post-Soviet-Yard)*
