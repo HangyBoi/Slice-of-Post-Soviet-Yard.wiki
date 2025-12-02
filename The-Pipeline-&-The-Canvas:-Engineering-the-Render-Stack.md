@@ -1,5 +1,4 @@
 ![Raw_Lit_Yard-ezgif com-optimize](https://github.com/user-attachments/assets/89ba7f21-5e19-4c13-83ea-525296d5f9c0)
-
 *Unlit Raw Mode vs Lit Mode*
 
 ## 1. Introduction: The Digital Lens
