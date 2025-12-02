@@ -1,5 +1,3 @@
-# The Living World: Engineering Reactive Geometry
-
 ![gif (1)](https://github.com/user-attachments/assets/5f367a68-30f9-4fa6-a97c-f9527cb642ec)
 
 *Geometry that reacts to the world.*
