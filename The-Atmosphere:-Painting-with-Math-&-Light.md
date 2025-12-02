@@ -1,5 +1,6 @@
 ![5video-ezgif com-optimize](https://github.com/user-attachments/assets/fa853011-983f-488d-a564-ed50d98dd920)
-*Day-Night Cycle*
+
+*Day-Night Cycle changing the mood of the Post-Soviet Yard*
 
 ## 1. Introduction: The Photographer's Eye
 With the pipeline established and the geometry reactive, the final layer of the project was purely atmospheric. Drawing from my background in photography, I treated the scene composition not as a level designer, but as a lighting artist. The goal was to move beyond "realistic" rendering into a specific, nostalgic mood using custom fog, palette swapping, and strategic lighting.
